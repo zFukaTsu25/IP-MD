@@ -12,7 +12,7 @@ Request Flow
 {
   "data": [
     {
-      "id": "001",
+      "id": "notebook",
       "name": "สมุดบันทึก",
       "price": 12900,
       "available": true
