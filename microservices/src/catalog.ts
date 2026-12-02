@@ -7,7 +7,7 @@ export type Product = {
 
 const fixtureProducts: readonly Product[] = [
     { id: "notebook", name: "สมุดบันทึก", priceSatang: 12900, available: true },
-    { id: "pen", name: "ปากกาสีน้ำเงิน", priceSatang: 2500, available: false },
+    { id: "pen", name: "ปากกา", priceSatang: 2500, available: false },
 ];
 
 export function getCatalogProducts(available?: boolean): Product[] {
