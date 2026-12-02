@@ -1,4 +1,5 @@
 import { Elysia, t } from "elysia";
+<<<<<<< HEAD
 import { getCatalogProducts } from "./catalog";
 
 const CatalogProductSchema = t.Object({
@@ -33,6 +34,39 @@ export const app = new Elysia()
       response: t.Object({ status: t.Literal("ok") }),
     },
   )
+=======
+import { getCatalogProducts } from "./db/catalog";
+
+const CatalogProductSchema = t.Object({
+  id: t.String(),
+  name: t.String(),
+  priceSatang: t.Number({ minimum: 0 }),
+  available: t.Boolean(),
+});
+
+const CatalogListSchema = t.Object({
+  data: t.Array(CatalogProductSchema),
+});
+
+const CatalogValidationErrorSchema = t.Object({
+  error: t.Object({
+    code: t.Literal("VALIDATION_ERROR"),
+    message: t.Literal("available must be true or false"),
+    details: t.Array(t.Object({
+      field: t.Literal("available"),
+      reason: t.Literal("invalid_value"),
+    })),
+  }),
+});
+
+export const app = new Elysia().get(
+  "/health",
+  () => ({ status: "ok" as const }),
+  {
+    response: t.Object({ status: t.Literal("ok") }),
+  },
+)
+>>>>>>> 497148174774ef9b9eab81a10521b3abb8471e05
   .get(
     "/api/v1/catalog/products",
     ({ query, set }) => {
@@ -59,4 +93,8 @@ export const app = new Elysia()
         422: CatalogValidationErrorSchema,
       },
     },
+<<<<<<< HEAD
   );
+=======
+  )
+>>>>>>> 497148174774ef9b9eab81a10521b3abb8471e05

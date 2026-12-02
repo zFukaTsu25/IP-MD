@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "extends": "app/tsconfig",
+=======
+  "extends": "$app/tsconfig.json",
+>>>>>>> 497148174774ef9b9eab81a10521b3abb8471e05
   "compilerOptions": {
     "allowJs": true,
     "checkJs": true,
@@ -12,6 +16,18 @@
     "moduleResolution": "bundler",
     "verbatimModuleSyntax": true
   },
-  "include": ["src", "test", "e2e", "*"],
-  "exclude": ["src/service-worker", "node_modules", ".svelte-kit", "build", "test-results", "playwright-report"]
+  "include": [
+    "src",
+    "test",
+    "e2e",
+    "*"
+  ],
+  "exclude": [
+    "src/service-worker",
+    "node_modules",
+    ".svelte-kit",
+    "build",
+    "test-results",
+    "playwright-report"
+  ]
 }
