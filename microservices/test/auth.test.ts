@@ -34,8 +34,8 @@ test('allows buyer resources but denies admin audit', async () => {
   expect(resources.status).toBe(200);
   expect(await resources.json()).toEqual({
     data: [
-      { id: 'res-201', code: 'ADP-USB-C-01', name: 'USB-C Adapter' },
-      { id: 'res-202', code: 'KBD-WL-02', name: 'Wireless Keyboard' }
+        { id: 'prod-1', name: 'notebook' },
+        { id: 'prod-2', name: 'pen' }
     ]
   });
   expect(audit.status).toBe(403);
