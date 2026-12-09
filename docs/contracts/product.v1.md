@@ -4,22 +4,6 @@
 
 ## Product
 
-ProductAPIv1.md
-4 KB
-Broccoli 🥦 [CS],  — 15:31
-/**
- * Product API v1 integration tests (Week 6 CRUD contract).
- *
- * IMPORTANT:
- * - Use a dedicated test database, never development/production data.
- * - Run migrations against that test database before running this suite.
-
-# Product API v1 — mini-ecommerce
-สถานะ: PROPOSED
-ขอบเขต: จัดการรายการสินค้า โดยใช้ Product ตาม CRUD plan
-
-## Product
-
 {
   "id": "r001",
   "code": "notebook",
