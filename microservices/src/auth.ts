@@ -5,7 +5,6 @@ type DemoUser = {
   role: 'buyer' | 'admin';
 };
 
-// session จำลองสำหรับฝึก — เดาได้ ห้ามใช้กับผู้ใช้จริง
 const demoSessions = new Map<string, DemoUser>([
   ['week7-test-buyer', { id: 'buyer-01', role: 'buyer' }],
   ['week7-test-admin', { id: 'admin-01', role: 'admin' }]
