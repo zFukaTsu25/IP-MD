@@ -1,9 +1,5 @@
 {
-<<<<<<< HEAD
-  "extends": "app/tsconfig",
-=======
-  "extends": "$app/tsconfig.json",
->>>>>>> 497148174774ef9b9eab81a10521b3abb8471e05
+  "extends": "$app/tsconfig",
   "compilerOptions": {
     "allowJs": true,
     "checkJs": true,
